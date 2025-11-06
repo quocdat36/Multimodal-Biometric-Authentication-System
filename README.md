@@ -1,44 +1,47 @@
-# Face Recognition with Tkinter
+# Tên Project: Multimodal Biometric Authentication System
 
-This project implements a face recognition system using Python, OpenCV, and Tkinter. The application provides a GUI for capturing images and recognizing faces in real-time.
+## Giới thiệu
+Đây là một hệ thống xác thực sinh trắc học đa phương thức được phát triển bằng Python và Tkinter. Nó tích hợp xác thực khuôn mặt, vân tay (giả lập) và giọng nói, sử dụng quy tắc hợp nhất "2 trên 3" để cấp quyền truy cập.
 
-## Features
+## Các Tính năng
+- Đăng ký người dùng mới với 3 mẫu sinh trắc học.
+- Huấn luyện mô hình nhận dạng khuôn mặt.
+- Xác thực đa phương thức với giao diện thân thiện và Status Log.
+- Hiển thị sóng âm thanh trực quan khi ghi âm.
 
-- **Face Detection**: Uses Haarcascade classifiers to detect provided faces in real-time.
-- **Face Recognition**: Implements a very simple face recognition mechanism to identify faces.
-- **Interactive GUI**: Provides a user-friendly interface built with Tkinter for easy interaction.
+## Yêu cầu Hệ thống
+- Python 3.7+
+- CMake (bắt buộc cho dlib)
+- Cần micro và webcam
 
-## Technologies Used
+## Cài đặt (trong thư mục project)
 
-- Python
-- OpenCV
-- Tkinter
-- Numpy
-- Jupyter Notebook
+1.  **Clone repository:**
+    `git clone [URL repository của bạn]`
+    `cd [tên thư mục project]`
 
-## File Structure
+2.  **Tạo và kích hoạt môi trường ảo:**
+    `python -m venv venv`
+    `.\venv\Scripts\activate` (Windows)
+    `source venv/bin/activate` (macOS/Linux)
 
-- `Face_Recognition.ipynb`: Jupyter notebook for testing and developing the face recognition algorithm.
-- `classifier.xml`: Pre-trained Haarcascade classifier for face detection.
-- `face_recognition_tkinter.py`: Main script to run the face recognition application.
-- `haarcascade_frontalface_default.xml`: Haarcascade XML file for face detection.
-- `tkinter_GUI.ipynb`: Jupyter notebook for creating and testing the Tkinter GUI.
-- `requirements.txt`: List of dependencies required to run the project.
+3.  **Cài đặt thư viện:**
+    `pip install -r requirements.txt`
 
-## Setup
+## Hướng dẫn Sử dụng
 
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/toximate/face-recognition-tkinter.git
-   ``` 
-   ```sh
-   cd face-recognition-tkinter
-   ```
-3. Install the required packages:
-      ```sh
-    pip install -r requirements.txt
-      ```
-4. Run the application:
-      ```sh
-    python face_recognition_tkinter.py
-      ```
+1.  **Khởi chạy ứng dụng:**
+    `python main_app.py`
+
+2.  **Đăng ký Người dùng Mới:**
+    - Nhập `User ID` (số).
+    - Nhấn "Register New User" và làm theo hướng dẫn trên giao diện (thu thập khuôn mặt, chọn ảnh vân tay, ghi âm giọng nói).
+
+3.  **Huấn luyện Mô hình:**
+    - Sau khi đăng ký người dùng mới, nhấn "Train Model" để cập nhật mô hình nhận dạng khuôn mặt.
+
+4.  **Xác thực Đăng nhập:**
+    - Nhấn "Load Live Fingerprint" để tải ảnh vân tay (của người dùng đã đăng ký) cho lần xác thực này.
+    - Nhấn "Start Authentication" và làm theo hướng dẫn. Hệ thống sẽ áp dụng quy tắc "2 trên 3".
+
+## Cấu trúc Project

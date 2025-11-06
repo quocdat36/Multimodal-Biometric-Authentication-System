@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.vscode/ # Optional
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+*.ipynb
+
+# Explicitly ignore classifier.xml if you want to regenerate it via training
+# or include it if it's essential for initial setup.
+# For a clean start, it's often better to ignore and regenerate.
+# classifier.xml
